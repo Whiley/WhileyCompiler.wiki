@@ -11,3 +11,6 @@ Notes about a C code generator module for Whiley.
 * objects will be boxed (UFN - until further notice)
 * reference counts
 * COW (copy on write)
+
+# Details
+## [structure]
