@@ -1,0 +1,5 @@
+The compiler for Whiley is structured as a collection of modules, with the backend code emitters under the main compiler module.  The C code is produced by the module wycc (and the Java byte code is produced by wyjc).  The module contains a couple of very small java files to glue together things (WyccMain & CFile) and one huge file that handles almost all of the heavy lifting (Wyil2CBuilder), which I refer to simply as builder.  The test suite for wycc should really (****) be common with all the other backends, but is implemented as a copy that has gotten a little out-of-sync.
+
+Builder (Wyil2CBuilder)is just that one class with one child class (Method) to store knowledge about the subroutines (Methods Or Functions - FOMs).  
+
+At the level above modules, there are numerous directories for related scripts, configurations files, and libraries.  The Whiley compiler is invoked by several different scripts under "bin/", with "bin/wycc" supporting, separately and in combinations, compilation of Whiley sources, generating C code, compiling the C code, linking those object files with support libraries, and executing the resulting program.
