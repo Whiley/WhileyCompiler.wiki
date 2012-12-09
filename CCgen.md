@@ -13,4 +13,4 @@ Notes about a C code generator module for Whiley.
 * COW (copy on write)
 
 # Details
-## [structure]
+## [structure] (https://github.com/DavePearce/Whiley/wiki/CCgenStructure)
