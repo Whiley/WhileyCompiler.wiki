@@ -7,4 +7,4 @@ Several important sub-projects are now underway.
 
 ## References for backend writers
 
-https://github.com/Whiley/WhileyCompiler/wiki/Floating-point
+[Floating point]
