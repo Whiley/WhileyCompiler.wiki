@@ -20,5 +20,3 @@ In Rust you can do this using Macros:
 http://stackoverflow.com/questions/32956050/how-to-create-a-static-string-at-compile-time
 
 I have found some situations where this is useful. For example, in creating a Z80 emulator it's useful to include the boot ROM as a compile-time constant from a file.
-
-> This might also be useful when making productivity tools for the language.
