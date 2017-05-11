@@ -25,4 +25,4 @@ This is a general starting point for discussions related to verification in Whil
 
 This is a general starting point for discussions related to compiling Whiley for different platforms (e.g. Java, JavaScript, LLVM, etc).  Please create new pages for each discussion point, and link them from here along with a short description.
 
-* [[Floating-point]]
+* [[Floating-point]].  A general discussion of how to provide floating point support in Whiley.
