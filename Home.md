@@ -11,7 +11,7 @@ This wiki provides a general discussion area for all topics related to Whiley.  
 
 This is a general starting point for discussing possible language extensions to Whiley.  This is essentially a incubation point before such proposals are formed into proper RFCs.  Please create new pages for each discussion point, and link them from here along with a short description.
 
-* Adding Meta-Programming Support.  This is a general discussion page about adding support for meta-programming to Whiley.
+* Adding [[Meta-Programming]] Support.  This is a general discussion page about adding support for meta-programming to Whiley.
 
 ## Type Checking
 
