@@ -1,5 +1,5 @@
 Todo: Write up ideas for smooth integration of floating point in Whiley without complicating the verifier.
-See forum thread: https://groups.google.com/forum/#!topic/whiley-discuss/K_cjcbJN5vU
+See [forum thread on modelling unknown bits](https://groups.google.com/forum/#!topic/whiley-discuss/K_cjcbJN5vU)
 
 ### Resources
 [IEEE 754-2008 (pdf)](https://www.csee.umbc.edu/~tsimo1/CMSC455/IEEE-754-2008.pdf)
