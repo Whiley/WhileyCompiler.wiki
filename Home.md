@@ -5,6 +5,6 @@ Several important sub-projects are now underway.
 * C code generation [here](https://github.com/DavePearce/Whiley/wiki/CCgen)
 
 
-## References for backend writers
+### References for backend writers
 
 * [[Floating-point]]
