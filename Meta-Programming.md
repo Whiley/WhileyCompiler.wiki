@@ -1,3 +1,1 @@
-# Meta-Programming
-
-This is a general discussion page about adding meta-programming support to Whiley.
+This is a general discussion page about adding meta-programming support to Whiley.  For example, C++ provides support for meta-programming via templates, whilst Rust provides support via macros.  Whiley has a proposal now for extending the language with templates (see #540).
