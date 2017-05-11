@@ -1,4 +1,4 @@
-[IEEE 754-2008](https://www.csee.umbc.edu/~tsimo1/CMSC455/IEEE-754-2008.pdf)
+[IEEE 754-2008 (pdf)](https://www.csee.umbc.edu/~tsimo1/CMSC455/IEEE-754-2008.pdf)
 
 [Intel instruction manual (pdf)](http://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-instruction-set-reference-manual-325383.pdf)
 
