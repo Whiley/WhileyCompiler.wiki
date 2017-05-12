@@ -31,4 +31,4 @@ This is a general starting point for discussions related to compiling Whiley for
 
 ## What now?
 
-Take a look at the our suggestions for [[Small-Project-Proposals]] and see if there is something you like, or maybe you have ideas for small projects that would be valuable to the Whiley community?
+Take a look at the our suggestions for [[Small-Project-Proposals]] and see if there is something you like, or maybe you have ideas for small projects that you want to add to our list?
