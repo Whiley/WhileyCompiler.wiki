@@ -28,3 +28,7 @@ This is a general starting point for discussions related to compiling Whiley for
 * [[Floating-point]].  A general discussion of how to provide floating point support in Whiley.
 * [[WebAssembly]]. Discussion of web-browser support and upcoming changes to WebAssembly.
 * [[Operating-Systems-and-Linking]]. Information relevant to supporting machine language backends on various operating systems.
+
+## What now?
+
+Take a look at the our suggestions for [Small-Project-Proposals] and see if there is something you like, or maybe you have ideas for small projects that would be valuable to the Whiley community?
