@@ -7,6 +7,7 @@ This is a list of smaller projects that are suitable for new Whiley programmers 
 ## UTF-8 Functions
 
 ## Statistical
+* histogram
 * mean
 * median
 
@@ -14,14 +15,3 @@ This is a list of smaller projects that are suitable for new Whiley programmers 
 
 ### cyclic pseduo-random-generators and pseudo-random permutations
 (references to papers coming later)
-
-## Statistical
-* histogram functions
-* mean
-* median
-
-## Advanced / Scientific
-
-# functions for statistical analysis
-
-# functions for signal processing
