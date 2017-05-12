@@ -7,9 +7,9 @@ This is a list of smaller projects that are suitable for new Whiley programmers 
 ## UTF-8 Functions
 
 ## Statistical
-* histogram
-* mean
-* median
+### histogram
+### mean
+### median
 
 ## Pseudo Random Number Generators (PRNG)
 
