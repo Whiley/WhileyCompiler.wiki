@@ -2,7 +2,7 @@ This is a list of smaller projects that are suitable for new Whiley programmers 
 
 (work in progress)
 
-### Library Functions
+# Library Functions
 
 ## UTF-8 Functions
 
@@ -12,7 +12,7 @@ This is a list of smaller projects that are suitable for new Whiley programmers 
 
 ## Pseudo Random Number Generators (PRNG)
 
-# cyclic pseduo-random-generators and pseudo-random permutations
+### cyclic pseduo-random-generators and pseudo-random permutations
 (references to papers coming later)
 
 ## Statistical
