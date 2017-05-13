@@ -6,7 +6,7 @@ The following licenses allow distribution of binaries without restrictions. The 
 
 (todo: identify and add more licenses)
 
-# Candidate Libraries for Porting
+## Candidate Libraries for Porting
 
 ### Compression and encryption
 * http://www.zlib.net/
@@ -17,4 +17,8 @@ The following licenses allow distribution of binaries without restrictions. The 
 * http://www.boost.org/doc/libs/1_64_0/libs/uuid/
 * http://www.boost.org/doc/libs/1_64_0/libs/numeric/ublas/doc/index.html
 * ? http://www.boost.org/doc/libs/1_50_0/libs/iostreams/doc/classes/zlib.html
+
+## Unevaluated Repositories with Boost license
+
+* https://github.com/dlang/phobos
 
