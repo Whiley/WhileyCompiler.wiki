@@ -1,4 +1,4 @@
-## Suitable Licenses for Whiley eco system
+## Suitable Licenses for Whiley Eco-system
 The following licenses allow distribution of binaries without restrictions. The licenses may have some restrictions on source code distributions, but no more than a disclaimer, requiring mentioning of authorship and propagation of the license itself.
 
 * [Zlib license (wikipedia)](https://en.wikipedia.org/wiki/Zlib_License)
@@ -6,7 +6,7 @@ The following licenses allow distribution of binaries without restrictions. The 
 
 (todo: identify and add more licenses)
 
-# Candidate Libraries for porting
+# Candidate Libraries for Porting
 
 ### Compression and encryption
 * http://www.zlib.net/
