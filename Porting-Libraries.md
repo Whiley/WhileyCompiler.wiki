@@ -22,7 +22,7 @@ The following licenses allow distribution of binaries without restrictions. The 
 * http://www.boost.org/doc/libs/1_64_0/libs/numeric/ublas/doc/index.html
 * ? http://www.boost.org/doc/libs/1_50_0/libs/iostreams/doc/classes/zlib.html
 
-## Unevaluated Repositories with Boost license
+## Unevaluated Repositories with Suitable License
 
-* https://github.com/dlang/phobos
+* https://github.com/dlang/phobos (uses Boost)
 
