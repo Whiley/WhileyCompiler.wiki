@@ -1,4 +1,4 @@
-This is a list of smaller projects that are suitable for new Whiley programmers or compiler developers. All the listed projects are considered valuable contributions to the Whiley eco-system. Please add a link to your implementation and what state it is in.
+This is a list of smaller projects that are suitable for new Whiley programmers or compiler developers. All the listed projects are considered valuable contributions to the Whiley eco-system. Feel free to add a link to your implementation and make sure to describe what state it is in.
 
 (work in progress)
 
