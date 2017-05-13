@@ -6,6 +6,10 @@ The following licenses allow distribution of binaries without restrictions. The 
 
 (todo: identify and add more licenses)
 
+## Ported Libraries
+
+(todo)
+
 ## Candidate Libraries for Porting
 
 ### Compression and encryption
