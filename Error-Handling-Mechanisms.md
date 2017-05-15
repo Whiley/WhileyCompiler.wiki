@@ -6,16 +6,27 @@ Simula didn't provide any specific mechanism to deal with errors. So you would h
 
 ### return variant record
 
+Rust.
+
 ### bottom value for all types
 
-NaN in IEEE754 floating point.
+NaN in IEEE754 floating point is an example of a bottom type.
 
 Abel has bottom.
 
-## callback
+## callback (synchronous)
+
+May allow the computation to continue after failure. One example of this is floating point exceptions another is emulation of hardware instructions that are missing on a CPU.
+
 ### function pointer
+
 ### Binding virtual functions
 Beta uses virtual functions for error-handling. When calling a function/object you subclass it first and bind
+
+## callback (async)
+
+Futures/Promises.
+
 
 ## long jump
 ### exceptions
