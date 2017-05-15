@@ -1,4 +1,4 @@
-Handling errors during runtime is one of the more problematic areas of everyday programming. This is an attempt to discuss various approaches to error handling found in other languages.
+Handling errors during runtime is one of the more problematic areas of everyday programming. This is an attempt to discuss various approaches to error handling found in other languages that are relevant to imperative programming.
 
 (Very sketchy. Work in progress.)
 
