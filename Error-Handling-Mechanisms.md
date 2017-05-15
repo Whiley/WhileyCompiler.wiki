@@ -1,5 +1,7 @@
 Handling errors during runtime is one of the more problematic areas of everyday programming. This is an attempt to discuss various approaches to error handling found in other languages.
 
+(Very sketchy. Work in progress.)
+
 ## return value
 ### return error values
 Simula didn't provide any specific mechanism to deal with errors. So you would have to use return values, this is also the approach taken in most older languages, also C.
