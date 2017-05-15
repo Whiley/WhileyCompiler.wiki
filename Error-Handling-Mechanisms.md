@@ -14,7 +14,7 @@ NaN in IEEE754 floating point is an example of a bottom type.
 
 Abel has bottom. (expand)
 
-## callback (synchronous)
+## callback (sync)
 
 May allow the computation to continue after failure. One example of this is floating point exceptions another is emulation of hardware instructions that are missing on a CPU.
 
