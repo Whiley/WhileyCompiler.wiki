@@ -23,7 +23,7 @@ May allow the computation to continue after failure. One example of this is floa
 ### function pointer
 
 ### Binding virtual functions
-Beta uses virtual functions for error-handling. When calling a function/object you subclass it first and bind
+Beta uses virtual functions for error-handling. When calling a function/object you subclass it inline and bind a virtual function in the current context with some custom action you want to be performed on errors.
 
 ## callback (async)
 
