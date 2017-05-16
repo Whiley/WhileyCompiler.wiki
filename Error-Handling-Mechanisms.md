@@ -15,7 +15,7 @@ Rust.
 
 NaN in IEEE754 floating point is an example of a bottom type.
 
-Abel has bottom. (expand)
+Abel has bottom and kleene logic.
 
 ## callback (sync)
 
