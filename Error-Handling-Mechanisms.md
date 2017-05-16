@@ -29,9 +29,11 @@ Beta uses virtual functions for error-handling. When calling a function/object y
 
 E.g. specialize the superclass/pattern function and the superclass/pattern error:
 
-`values -> function(#
-    error:<(# do handle_error... #);
-#)`
+`values -> function(#`
+
+`    error:<(# do handle_error... #);`
+
+`#)`
 
 
 ## callback (async)
