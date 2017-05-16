@@ -23,10 +23,12 @@ May allow the computation to continue after failure. One example of this is floa
 
 ### function reference as parameter
 
-### Binding virtual functions
+### subclassing and binding virtual functions
+
 Beta uses virtual functions for error-handling. When calling a function/object you subclass it inline and bind a virtual function in the current context with some custom action you want to be performed on errors.
 
-E.g.
+E.g. specialize the superclass/pattern function and the superclass/pattern error:
+
 `values -> function(#`
 `    error:<(# do handle_error... #);`
 `#)`
@@ -38,4 +40,11 @@ Futures/Promises.
 
 
 ## long jump
-### exceptions
+
+### direct long jump
+
+Classic C implementation. Implementation: reset the stackpointer and set the instruction pointer to a location that sets the registers to a valid state.
+
+### exceptions with stack unrolling
+
+C++, Python etc
