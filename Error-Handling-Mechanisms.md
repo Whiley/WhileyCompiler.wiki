@@ -43,7 +43,7 @@ Futures/Promises.
 
 ### direct long jump
 
-Classic C implementation. Implementation: reset the stackpointer and set the instruction pointer to a location that sets the registers to a valid state.
+Classic C implementation: reset the stackpointer and set the instruction pointer to a location that sets the registers to a valid state.
 
 ### exceptions with stack unrolling
 
