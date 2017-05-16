@@ -4,9 +4,10 @@ Handling errors during runtime is one of the more problematic areas of everyday 
 
 ## return value
 ### return error values
+
 Simula didn't provide any specific mechanism to deal with errors. So you would have to use return values, this is also the approach taken in most older languages, also C.
 
-### return variant record
+### return tagged union
 
 Rust.
 
@@ -20,10 +21,16 @@ Abel has bottom. (expand)
 
 May allow the computation to continue after failure. One example of this is floating point exceptions another is emulation of hardware instructions that are missing on a CPU.
 
-### function pointer
+### function reference as parameter
 
 ### Binding virtual functions
 Beta uses virtual functions for error-handling. When calling a function/object you subclass it inline and bind a virtual function in the current context with some custom action you want to be performed on errors.
+
+E.g.
+`values -> function(#`
+`    error:<(# do handle_error... #);`
+`#)`
+
 
 ## callback (async)
 
