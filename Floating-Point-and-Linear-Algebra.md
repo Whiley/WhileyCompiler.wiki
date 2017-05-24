@@ -15,3 +15,8 @@ See [forum thread on modelling unknown bits](https://groups.google.com/forum/#!t
 [Intel intrinsics guide (online browser)](https://software.intel.com/sites/landingpage/IntrinsicsGuide/)
 
 [Instruction performance on various CPUs: cycles, throughput (pdf)](http://www.agner.org/optimize/instruction_tables.pdf)
+
+
+### Papers on verification:
+
+[Invariant and Type Inference for Matrices? (pdf, VMCAI2010) ](https://pdfs.semanticscholar.org/cc73/862b967b1d980dcb275c2837934e84b0115e.pdf?_ga=2.100969094.660364575.1495631245-1029460532.1495397561) 
