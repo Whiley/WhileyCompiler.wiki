@@ -1,5 +1,4 @@
 Ada has top-down resolution vs C++ bottom-up resolution:
-
 http://www.adacore.com/adaanswers/gems/gem-50/
 
 Rust infers type parameters to generics based on methods being used:
