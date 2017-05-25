@@ -2,8 +2,8 @@
 
 The following state information may be useful
 
-* storage/memory/state has been corrupted
-* state may have changed, but data heap invariants still hold
+* storage/memory/state has been corrupted (please reload service)
+* state may have changed, but data heap invariants still hold (continue if you must)
 * full rollback, everything is the way it was before you called in (conceptually)
 
 Indication of causes can be useful:
