@@ -10,7 +10,6 @@ Indication of causes can be useful:
 
 * timeout failure (may try again)
 * external resource failed (may try again)
-
 * too much looping (if you try again, do something differently)
 * internal resource full/empty (do something differently)
 
