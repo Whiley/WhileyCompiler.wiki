@@ -1,4 +1,4 @@
-# Exceptions
+# Exceptional Information
 
 The following state information may be useful
 
