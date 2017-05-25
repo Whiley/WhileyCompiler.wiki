@@ -19,7 +19,7 @@ Another form for ownership management is reference counting, either with a seper
 
 ### Copy on Write References?
 
-Functional languages like Lisp/Haskell.
+S-Expressions, functional languages like Lisp/Haskell.
 
 But there are other variants that are possible. What about a copy_on_write_ptr? That is more difficult to achieve since you need to detect whether a method can modify an object and create a copy before modification takes place. Maybe static analysis can help here and inject copying code where appropriate.
 
