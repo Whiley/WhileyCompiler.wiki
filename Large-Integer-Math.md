@@ -1,7 +1,7 @@
 WebAssembly does not support control register flags such as carry and overflow. We therefore need to use other detection mechanisms.
 ### Signed addition
 
-for a+b we have:
+for `a+b` we have:
 
     overflow = b>0 and a > (intmax - b) or b < 0 and a < (intmin - b)
 
