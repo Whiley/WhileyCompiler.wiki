@@ -9,8 +9,10 @@ The following state information may be useful
 The following causes may be useful
 
 * timeout failure (may try again)
+* external resource failed (may try again)
+
 * too much looping (if you try again, do something differently)
-* resource full/empty
+* internal resource full/empty (do something differently)
 
 The following information would be useful for logging errors, so exceptions might provide it:
 
