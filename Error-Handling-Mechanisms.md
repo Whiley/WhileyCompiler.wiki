@@ -3,8 +3,8 @@
 The following state information may be useful
 
 * storage/memory/state has been corrupted
-* data heap invariants still hold
-* full rollback everything is the way it was before you called in (conceptually)
+* state may have changed, but data heap invariants still hold
+* full rollback, everything is the way it was before you called in (conceptually)
 
 The following causes may be useful
 
