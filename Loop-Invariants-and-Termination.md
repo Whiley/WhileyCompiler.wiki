@@ -9,7 +9,9 @@ In cases where proving termination isn't possible then one could require a @maxl
 
 ### where unrolling is beneficial but proving termination isn't possible
 
-    while ... dostuff
+    while condition
+        dostuff
+        assert something   /// proven true when loop is unrolled
 
 translates into
 
@@ -18,3 +20,4 @@ translates into
        n = n+1
     while condition @maxloops(10000000)
        dostuff
+       assert something
