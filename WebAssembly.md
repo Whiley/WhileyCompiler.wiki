@@ -11,5 +11,5 @@ Resources:
 
 
 Tools:
-* [Wasm Fiddle (online tool)](https://wasdk.github.io/WasmFiddle/)
-* [Wasm Explorer (online tool)](https://mbebenita.github.io/WasmExplorer/)
+* [WebAssembly Fiddle (online tool)](https://wasdk.github.io/WasmFiddle/)
+* [WebAssembly Explorer (online tool)](https://mbebenita.github.io/WasmExplorer/)
