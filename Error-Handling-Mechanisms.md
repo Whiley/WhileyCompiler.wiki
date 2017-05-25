@@ -6,7 +6,7 @@ The following state information may be useful
 * state may have changed, but data heap invariants still hold
 * full rollback, everything is the way it was before you called in (conceptually)
 
-The following causes may be useful
+Indication of causes can be useful:
 
 * timeout failure (may try again)
 * external resource failed (may try again)
@@ -14,7 +14,7 @@ The following causes may be useful
 * too much looping (if you try again, do something differently)
 * internal resource full/empty (do something differently)
 
-The following information would be useful for logging errors, so exceptions might provide it:
+Some information would be useful for logging errors:
 
 * module id
 * version of module id
