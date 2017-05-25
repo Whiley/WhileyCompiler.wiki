@@ -1,3 +1,25 @@
+# Exceptions
+
+The following state information may be useful
+
+* storage/memory/state has been corrupted
+* invariants still holds
+* full rollback
+
+The following causes may be useful
+
+* timeout failure (may try again)
+* too much looping (if you try again, do something differently)
+* resource full/empty
+
+The following information would be useful for logging errors, so exceptions might provide it:
+
+* module id
+* version of module id
+* location/line number
+
+# Error Handling in Other Languages
+
 Handling errors during runtime is one of the more problematic areas of everyday programming. This is an attempt to discuss various approaches to error handling found in other languages that are relevant to imperative programming.
 
 (Very sketchy. Work in progress.)
