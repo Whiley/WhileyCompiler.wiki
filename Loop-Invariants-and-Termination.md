@@ -1,13 +1,15 @@
 Some premature thoughts on infinite loops...
 
-### injected loop counters to ensure termination
+### Injected Loop Counters
 
 In cases where proving termination isn't possible then one could require a @maxloops annotation which the compiler could translate into a counter.
 
     while ... @maxloops(1000000)
 
 
-### where unrolling is beneficial but proving termination isn't possible
+### Partial Unrolling
+
+where unrolling is beneficial but proving termination isn't possible
 
     while condition
         dostuff
