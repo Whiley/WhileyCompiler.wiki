@@ -1,6 +1,6 @@
 # The Whiley Compiler
 
-This wiki provides a general discussion for the WhileyCompiler.  The intention is to facilitate discussions around how to improve its design.
+This wiki provides a general discussion for the Whiley Compiler.  
 
 ## Overview
 
