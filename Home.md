@@ -1,34 +1,11 @@
-# Welcome to the Whiley wiki!
+# The WhileyCompiler
 
-This wiki provides a general discussion area for all topics related to Whiley.  This is broken down into the following topics:
+This wiki provides a general discussion for the WhileyCompiler.  The intention is to facilitate discussions around how to improve its design.
 
-1. Language Extensions
-2. Type Checking
-3. Verification
-4. Backend Compilation
+## Overview
 
-## Language Extensions
+The WhileyCompiler is one component of the larger [WhileyBuildTool](https://github.com/Whiley/WhileyBuildTool).  When you run `wy build` on the command line, you are running the WhileyBuildTool which, in turn, runs the WhileyCompiler (amongst other things).  The goal of the WhileyCompiler is to take one or more `whiley` files along with zero or more `wyil` files (i.e. package dependencies) and produce a single `wyil` file.  The `wyil` format is the Whiley Intermediate Language which, roughly speaking, provides an [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree) representation of the `whiley` files.  A key point here is that the WhileyCompiler only produces `wyil` files --- it does not, for example, generate JavaScript files or other executable formats (these are handled by other components of the build tool).
 
-This is a general starting point for discussing possible language extensions to Whiley.  This is essentially a incubation point before such proposals are formed into proper RFCs.  Please create new pages for each discussion point, and link them from here along with a short description.
+## Stages
 
-* Adding [[Meta-Programming]] Support.  This is a general discussion page about adding support for meta-programming to Whiley.
-
-## Type Checking
-
-This is a general starting point for discussions related to type checking in Whiley, such as regarding the the algorithms being used and how they work.  Please create new pages for each discussion point, and link them from here along with a short description.
-
-## Verification
-
-This is a general starting point for discussions related to verification in Whiley, in particular those algorithms used for verification condition generation and automated theorem proving.  Please create new pages for each discussion point, and link them from here along with a short description.
-
-## Backend Compilation
-
-This is a general starting point for discussions related to compiling Whiley for different platforms (e.g. Java, JavaScript, LLVM, etc).  Please create new pages for each discussion point, and link them from here along with a short description.
-
-* [[Floating-point]].  A general discussion of how to provide floating point support in Whiley.
-* [[WebAssembly]]. Discussion of web-browser support and upcoming changes to WebAssembly.
-* [[Operating-Systems-and-Linking]]. Information relevant to supporting machine language backends on various operating systems.
-
-## What now?
-
-Take a look at the our suggestions for [[Small-Project-Proposals]] and see if there is something you like, or maybe you have ideas for small projects that you want to see added to our list?
+## Intermediate Language
