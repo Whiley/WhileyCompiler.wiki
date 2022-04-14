@@ -3,3 +3,5 @@
 * Error markers in `wyil` files doesn't make sense.
 
 * Problem with names have references to their declaration.  In some sense, this is quite nice.  But, for example, it is very problematic when comparing two types for equality in the syntactic heap.
+
+* Does it make sense to have a revised SyntacticHeap specification?
